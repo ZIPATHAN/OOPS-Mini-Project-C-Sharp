@@ -146,10 +146,10 @@ namespace SimpleLibraryApp
             Library library = new Library();
 
             // Add a regular book
-            library.AddBook("C# Basics", "John Doe", "11111", 99.99);
+            library.AddBook("Expert C#", "Prathan Dewade", "11111", 119.99);
 
             // Create and display EBook before adding
-            EBook advancedEBook = new EBook("Expert C#", "Simran Kaur", "55331", 89.99, 15.3);
+            EBook advancedEBook = new EBook("C# Basics", "Zulfiqar", "55331", 89.19, 15.3);
             advancedEBook.Display();  // Optional preview
             library.AddBook(advancedEBook);
 
@@ -158,11 +158,11 @@ namespace SimpleLibraryApp
 
             // Create members
             Member regular = new Member("Swapnil", "M001");
-            PremiumMember premium = new PremiumMember("Anjali", "P001");
+            PremiumMember premium = new PremiumMember("Kishor", "P001");
 
             // Borrowing
-            regular.BorrowBook(library.GetBook(0));  // C# Basics
-            premium.BorrowBook(library.GetBook(1));  // Expert C#
+            regular.BorrowBook(library.GetBook(0)); 
+            premium.BorrowBook(library.GetBook(1));  
 
             // Show borrowed books
             regular.ShowBorrowedBooks();
