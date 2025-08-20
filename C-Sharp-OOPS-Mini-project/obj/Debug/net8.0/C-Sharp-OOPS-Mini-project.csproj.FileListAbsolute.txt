@@ -1,0 +1,15 @@
+E:\TechRel\dot_net\C-SHARP_ASSIGNMENT\C-Sharp-OOPS-Mini-project\C-Sharp-OOPS-Mini-project\bin\Debug\net8.0\C-Sharp-OOPS-Mini-project.exe
+E:\TechRel\dot_net\C-SHARP_ASSIGNMENT\C-Sharp-OOPS-Mini-project\C-Sharp-OOPS-Mini-project\bin\Debug\net8.0\C-Sharp-OOPS-Mini-project.deps.json
+E:\TechRel\dot_net\C-SHARP_ASSIGNMENT\C-Sharp-OOPS-Mini-project\C-Sharp-OOPS-Mini-project\bin\Debug\net8.0\C-Sharp-OOPS-Mini-project.runtimeconfig.json
+E:\TechRel\dot_net\C-SHARP_ASSIGNMENT\C-Sharp-OOPS-Mini-project\C-Sharp-OOPS-Mini-project\bin\Debug\net8.0\C-Sharp-OOPS-Mini-project.dll
+E:\TechRel\dot_net\C-SHARP_ASSIGNMENT\C-Sharp-OOPS-Mini-project\C-Sharp-OOPS-Mini-project\bin\Debug\net8.0\C-Sharp-OOPS-Mini-project.pdb
+E:\TechRel\dot_net\C-SHARP_ASSIGNMENT\C-Sharp-OOPS-Mini-project\C-Sharp-OOPS-Mini-project\obj\Debug\net8.0\C-Sharp-OOPS-Mini-project.GeneratedMSBuildEditorConfig.editorconfig
+E:\TechRel\dot_net\C-SHARP_ASSIGNMENT\C-Sharp-OOPS-Mini-project\C-Sharp-OOPS-Mini-project\obj\Debug\net8.0\C-Sharp-OOPS-Mini-project.AssemblyInfoInputs.cache
+E:\TechRel\dot_net\C-SHARP_ASSIGNMENT\C-Sharp-OOPS-Mini-project\C-Sharp-OOPS-Mini-project\obj\Debug\net8.0\C-Sharp-OOPS-Mini-project.AssemblyInfo.cs
+E:\TechRel\dot_net\C-SHARP_ASSIGNMENT\C-Sharp-OOPS-Mini-project\C-Sharp-OOPS-Mini-project\obj\Debug\net8.0\C-Sharp-OOPS-Mini-project.csproj.CoreCompileInputs.cache
+E:\TechRel\dot_net\C-SHARP_ASSIGNMENT\C-Sharp-OOPS-Mini-project\C-Sharp-OOPS-Mini-project\obj\Debug\net8.0\C-Sharp-OOPS-Mini-project.sourcelink.json
+E:\TechRel\dot_net\C-SHARP_ASSIGNMENT\C-Sharp-OOPS-Mini-project\C-Sharp-OOPS-Mini-project\obj\Debug\net8.0\C-Sharp-OOPS-Mini-project.dll
+E:\TechRel\dot_net\C-SHARP_ASSIGNMENT\C-Sharp-OOPS-Mini-project\C-Sharp-OOPS-Mini-project\obj\Debug\net8.0\refint\C-Sharp-OOPS-Mini-project.dll
+E:\TechRel\dot_net\C-SHARP_ASSIGNMENT\C-Sharp-OOPS-Mini-project\C-Sharp-OOPS-Mini-project\obj\Debug\net8.0\C-Sharp-OOPS-Mini-project.pdb
+E:\TechRel\dot_net\C-SHARP_ASSIGNMENT\C-Sharp-OOPS-Mini-project\C-Sharp-OOPS-Mini-project\obj\Debug\net8.0\C-Sharp-OOPS-Mini-project.genruntimeconfig.cache
+E:\TechRel\dot_net\C-SHARP_ASSIGNMENT\C-Sharp-OOPS-Mini-project\C-Sharp-OOPS-Mini-project\obj\Debug\net8.0\ref\C-Sharp-OOPS-Mini-project.dll
